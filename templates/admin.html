@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel - Search Relevance and Ranking Optimization System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Admin – Upload Documents</h1>
+
+<nav>
+    <a href="/">Search</a> | <a href="/admin">Admin Panel</a>
+</nav>
+
+<form method="POST">
+    <input type="text" name="title" placeholder="Document Title" required><br><br>
+    <textarea name="content" placeholder="Document Content" rows="6" required></textarea><br><br>
+    <button type="submit">Upload</button>
+</form>
+
+</body>
+</html>
